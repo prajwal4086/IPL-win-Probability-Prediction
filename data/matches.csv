@@ -1,0 +1,701 @@
+batting_team,bowling_team,venue,runs_left,balls_left,wickets_left,current_rr,required_rr,result
+LSG,RR,Eden Gardens,73,22,4,3.46,19.91,0
+DC,SRH,Narendra Modi Stadium,22,22,2,7.67,6.0,1
+LSG,RR,Arun Jaitley Stadium,66,7,2,2.5,56.57,0
+PBKS,GT,M Chinnaswamy Stadium,26,88,5,8.08,1.77,1
+SRH,LSG,Eden Gardens,65,84,9,30.34,4.64,1
+RCB,KKR,Eden Gardens,68,70,9,10.37,5.83,1
+SRH,DC,Sawai Mansingh Stadium,29,6,6,3.92,29.0,0
+LSG,MI,MA Chidambaram Stadium,28,40,2,8.95,4.2,1
+CSK,MI,Sawai Mansingh Stadium,60,82,5,8.41,4.39,1
+PBKS,RR,Arun Jaitley Stadium,38,27,6,7.16,8.44,1
+RCB,GT,Arun Jaitley Stadium,65,61,4,13.92,6.39,1
+RCB,CSK,Narendra Modi Stadium,59,28,3,6.25,12.64,0
+CSK,SRH,MA Chidambaram Stadium,79,32,9,11.16,14.81,0
+KKR,DC,Narendra Modi Stadium,29,28,4,5.69,6.21,0
+MI,DC,M Chinnaswamy Stadium,60,88,4,14.91,4.09,1
+KKR,LSG,Narendra Modi Stadium,24,40,3,13.56,3.6,1
+RCB,SRH,Narendra Modi Stadium,53,49,9,3.47,6.49,0
+LSG,RR,Wankhede Stadium,68,43,3,5.67,9.49,0
+KKR,CSK,M Chinnaswamy Stadium,73,32,8,9.18,13.69,0
+RCB,RR,Narendra Modi Stadium,13,7,6,2.71,11.14,0
+KKR,RCB,Narendra Modi Stadium,69,72,3,16.25,5.75,1
+LSG,DC,Sawai Mansingh Stadium,24,52,7,10.18,2.77,1
+RR,GT,Arun Jaitley Stadium,32,42,5,8.38,4.57,1
+CSK,GT,Eden Gardens,37,81,2,18.12,2.74,1
+DC,RCB,Narendra Modi Stadium,6,69,8,11.65,0.52,1
+RCB,CSK,MA Chidambaram Stadium,39,43,8,12.6,5.44,1
+KKR,GT,Arun Jaitley Stadium,31,6,3,5.89,31.0,0
+RCB,LSG,Arun Jaitley Stadium,41,44,8,4.29,5.59,0
+SRH,PBKS,Arun Jaitley Stadium,71,55,7,6.67,7.75,0
+RCB,DC,Wankhede Stadium,60,74,6,14.21,4.86,1
+PBKS,KKR,M Chinnaswamy Stadium,78,67,2,6.7,6.99,0
+CSK,DC,Narendra Modi Stadium,59,76,9,5.48,4.66,1
+RCB,GT,Eden Gardens,75,90,2,27.4,5.0,1
+LSG,SRH,MA Chidambaram Stadium,61,68,8,11.4,5.38,1
+LSG,RCB,Arun Jaitley Stadium,60,82,3,7.9,4.39,1
+RR,SRH,Narendra Modi Stadium,25,36,7,6.14,4.17,1
+RR,MI,Arun Jaitley Stadium,39,57,2,7.88,4.11,1
+RCB,SRH,Arun Jaitley Stadium,27,38,3,11.91,4.26,1
+CSK,GT,M Chinnaswamy Stadium,71,24,8,11.06,17.75,0
+RCB,RR,Eden Gardens,16,76,3,15.21,1.26,1
+CSK,MI,Wankhede Stadium,35,37,6,8.91,5.68,1
+PBKS,KKR,MA Chidambaram Stadium,47,51,9,9.13,5.53,1
+PBKS,RCB,Arun Jaitley Stadium,60,77,8,20.14,4.68,1
+CSK,LSG,Arun Jaitley Stadium,34,8,3,7.58,25.5,0
+GT,RCB,M Chinnaswamy Stadium,47,36,6,9.64,7.83,1
+DC,SRH,M Chinnaswamy Stadium,79,39,4,12.69,12.15,0
+CSK,DC,Eden Gardens,26,6,4,4.56,26.0,0
+CSK,GT,Arun Jaitley Stadium,77,15,5,5.09,30.8,0
+DC,GT,M Chinnaswamy Stadium,46,61,4,4.43,4.52,1
+KKR,RR,Sawai Mansingh Stadium,34,18,8,2.88,11.33,0
+GT,PBKS,Narendra Modi Stadium,54,66,2,7.0,4.91,1
+GT,SRH,Arun Jaitley Stadium,15,34,5,10.77,2.65,1
+GT,SRH,Arun Jaitley Stadium,48,21,4,10.91,13.71,1
+GT,MI,Arun Jaitley Stadium,76,53,2,4.32,8.6,0
+PBKS,MI,Arun Jaitley Stadium,65,16,8,6.82,24.38,0
+DC,RCB,Eden Gardens,23,84,3,26.0,1.64,1
+KKR,RR,Sawai Mansingh Stadium,10,47,4,9.75,1.28,1
+GT,PBKS,Arun Jaitley Stadium,25,34,4,9.79,4.41,1
+DC,KKR,M Chinnaswamy Stadium,14,68,2,19.77,1.24,1
+KKR,LSG,Sawai Mansingh Stadium,58,72,6,14.94,4.83,1
+GT,SRH,Arun Jaitley Stadium,30,57,6,7.12,3.16,1
+GT,MI,Eden Gardens,76,40,5,10.08,11.4,1
+CSK,PBKS,Wankhede Stadium,32,31,7,8.38,6.19,1
+LSG,DC,Sawai Mansingh Stadium,68,30,9,4.87,13.6,0
+RCB,SRH,MA Chidambaram Stadium,41,35,3,10.64,7.03,1
+KKR,RR,Narendra Modi Stadium,56,74,2,8.55,4.54,1
+SRH,MI,Narendra Modi Stadium,12,55,2,7.78,1.31,1
+DC,MI,Narendra Modi Stadium,55,36,6,3.45,9.17,0
+GT,PBKS,M Chinnaswamy Stadium,25,7,7,6.84,21.43,0
+RR,MI,Eden Gardens,22,74,9,21.45,1.78,1
+PBKS,SRH,Arun Jaitley Stadium,71,37,8,7.61,11.51,0
+KKR,PBKS,Wankhede Stadium,80,70,7,18.66,6.86,1
+CSK,KKR,Arun Jaitley Stadium,77,66,4,13.56,7.0,1
+DC,LSG,Arun Jaitley Stadium,50,38,3,9.41,7.89,1
+RCB,RR,Sawai Mansingh Stadium,29,12,9,2.79,14.5,0
+PBKS,GT,MA Chidambaram Stadium,60,36,8,5.36,10.0,0
+RCB,KKR,M Chinnaswamy Stadium,21,37,6,3.55,3.41,1
+CSK,KKR,Narendra Modi Stadium,67,31,3,12.04,12.97,1
+MI,CSK,Wankhede Stadium,57,28,9,2.76,12.21,0
+RCB,SRH,Wankhede Stadium,13,78,4,16.67,1.0,1
+PBKS,GT,M Chinnaswamy Stadium,48,78,8,18.41,3.69,1
+CSK,DC,Sawai Mansingh Stadium,6,43,4,11.73,0.84,1
+SRH,MI,Sawai Mansingh Stadium,56,73,4,15.58,4.6,1
+SRH,MI,Sawai Mansingh Stadium,16,83,4,12.95,1.16,1
+DC,CSK,Sawai Mansingh Stadium,8,9,8,5.82,5.33,1
+KKR,MI,Eden Gardens,70,67,7,16.44,6.27,1
+PBKS,CSK,Arun Jaitley Stadium,21,58,6,14.22,2.17,1
+KKR,SRH,Eden Gardens,61,40,7,8.94,9.15,0
+SRH,LSG,M Chinnaswamy Stadium,25,7,7,3.37,21.43,0
+SRH,CSK,Narendra Modi Stadium,58,67,7,17.13,5.19,1
+RR,CSK,Eden Gardens,15,46,6,12.36,1.96,1
+RR,RCB,Narendra Modi Stadium,75,69,2,20.36,6.52,1
+SRH,MI,Narendra Modi Stadium,36,56,8,6.98,3.86,1
+CSK,RR,M Chinnaswamy Stadium,62,32,2,4.86,11.62,0
+LSG,RR,Wankhede Stadium,52,41,4,8.93,7.61,1
+KKR,GT,Arun Jaitley Stadium,58,67,3,10.34,5.19,1
+LSG,GT,MA Chidambaram Stadium,8,48,4,4.29,1.0,1
+PBKS,MI,Sawai Mansingh Stadium,50,38,7,6.03,7.89,0
+RR,LSG,Eden Gardens,43,54,5,11.83,4.78,1
+KKR,PBKS,Sawai Mansingh Stadium,62,38,6,4.41,9.79,0
+RCB,CSK,Arun Jaitley Stadium,53,73,3,9.23,4.36,1
+PBKS,RR,Arun Jaitley Stadium,75,23,2,10.19,19.57,0
+SRH,RCB,Narendra Modi Stadium,73,41,5,11.15,10.68,1
+KKR,GT,Narendra Modi Stadium,77,18,8,8.52,25.67,0
+LSG,DC,Sawai Mansingh Stadium,67,60,3,15.5,6.7,1
+RR,CSK,M Chinnaswamy Stadium,17,78,4,22.46,1.31,1
+MI,RCB,Arun Jaitley Stadium,64,84,2,29.5,4.57,1
+LSG,DC,Wankhede Stadium,22,45,5,11.76,2.93,1
+DC,PBKS,MA Chidambaram Stadium,69,63,2,13.05,6.57,1
+LSG,PBKS,Sawai Mansingh Stadium,70,76,3,12.47,5.53,1
+LSG,RCB,Wankhede Stadium,41,6,9,5.46,41.0,0
+RCB,GT,Eden Gardens,19,6,6,3.92,19.0,0
+LSG,DC,MA Chidambaram Stadium,58,33,5,6.07,10.55,0
+SRH,GT,M Chinnaswamy Stadium,39,28,3,3.29,8.36,0
+PBKS,CSK,Sawai Mansingh Stadium,61,57,8,11.9,6.42,1
+RCB,LSG,M Chinnaswamy Stadium,61,31,5,7.23,11.81,0
+RR,RCB,Wankhede Stadium,47,84,2,23.17,3.36,1
+KKR,RCB,M Chinnaswamy Stadium,52,59,4,5.64,5.29,1
+DC,LSG,M Chinnaswamy Stadium,77,6,5,8.39,77.0,0
+PBKS,SRH,Arun Jaitley Stadium,48,51,4,14.78,5.65,1
+KKR,GT,Narendra Modi Stadium,19,43,7,8.05,2.65,1
+RR,MI,Eden Gardens,52,6,2,6.31,52.0,0
+DC,GT,Arun Jaitley Stadium,18,79,3,16.76,1.37,1
+GT,PBKS,M Chinnaswamy Stadium,57,8,5,4.35,42.75,0
+KKR,RR,Eden Gardens,64,53,6,8.2,7.25,1
+GT,MI,Wankhede Stadium,79,31,6,5.68,15.29,0
+PBKS,RR,Eden Gardens,68,82,6,22.58,4.98,1
+RR,DC,Arun Jaitley Stadium,5,70,7,11.81,0.43,1
+KKR,SRH,MA Chidambaram Stadium,6,17,4,6.02,2.12,1
+MI,PBKS,Eden Gardens,34,48,4,12.27,4.25,1
+CSK,GT,Wankhede Stadium,37,66,9,7.78,3.36,1
+PBKS,RR,Wankhede Stadium,77,38,8,9.12,12.16,0
+SRH,MI,Wankhede Stadium,22,66,9,18.54,2.0,1
+GT,RCB,Sawai Mansingh Stadium,42,55,3,12.04,4.58,1
+SRH,RCB,Sawai Mansingh Stadium,40,84,8,29.33,2.86,1
+SRH,RR,Narendra Modi Stadium,70,41,9,5.65,10.24,1
+SRH,MI,Sawai Mansingh Stadium,56,18,9,3.73,18.67,0
+PBKS,RCB,Arun Jaitley Stadium,22,71,8,14.2,1.86,1
+PBKS,RCB,M Chinnaswamy Stadium,19,6,4,4.11,19.0,0
+RCB,MI,Eden Gardens,68,66,5,5.28,6.18,0
+MI,GT,Sawai Mansingh Stadium,75,39,7,5.78,11.54,0
+GT,LSG,Wankhede Stadium,63,67,9,10.34,5.64,1
+PBKS,RCB,Wankhede Stadium,66,6,2,6.34,66.0,0
+PBKS,RR,Sawai Mansingh Stadium,54,33,4,11.72,9.82,1
+GT,KKR,Sawai Mansingh Stadium,53,65,2,13.41,4.89,1
+SRH,LSG,Arun Jaitley Stadium,73,19,9,2.44,23.05,0
+MI,PBKS,MA Chidambaram Stadium,52,39,9,10.45,8.0,1
+RR,MI,M Chinnaswamy Stadium,68,65,7,10.99,6.28,1
+PBKS,SRH,Arun Jaitley Stadium,50,70,7,9.88,4.29,1
+RR,GT,M Chinnaswamy Stadium,23,21,4,8.05,6.57,1
+MI,PBKS,Eden Gardens,80,6,9,5.75,80.0,0
+DC,RCB,Eden Gardens,77,7,4,6.79,66.0,0
+KKR,DC,Sawai Mansingh Stadium,62,29,8,7.09,12.83,0
+GT,DC,M Chinnaswamy Stadium,20,70,4,6.02,1.71,1
+DC,MI,MA Chidambaram Stadium,29,8,4,5.27,21.75,0
+DC,MI,Eden Gardens,63,15,8,4.57,25.2,0
+SRH,GT,Arun Jaitley Stadium,48,85,6,15.79,3.39,1
+CSK,RR,M Chinnaswamy Stadium,8,50,6,11.81,0.96,1
+GT,PBKS,Wankhede Stadium,66,47,8,14.88,8.43,1
+SRH,MI,Narendra Modi Stadium,51,67,4,18.86,4.57,1
+PBKS,CSK,Arun Jaitley Stadium,33,79,6,17.01,2.51,1
+SRH,CSK,MA Chidambaram Stadium,64,39,8,9.1,9.85,1
+RR,MI,Eden Gardens,25,46,3,3.98,3.26,1
+CSK,SRH,MA Chidambaram Stadium,67,76,2,17.08,5.29,1
+PBKS,SRH,MA Chidambaram Stadium,5,34,9,3.71,0.88,1
+KKR,RCB,Narendra Modi Stadium,31,55,5,15.42,3.38,1
+LSG,KKR,Sawai Mansingh Stadium,14,48,9,14.83,1.75,1
+RCB,GT,Wankhede Stadium,47,48,7,9.08,5.88,1
+MI,KKR,Sawai Mansingh Stadium,79,37,2,5.29,12.81,0
+CSK,GT,MA Chidambaram Stadium,5,78,6,15.94,0.38,1
+PBKS,RR,Sawai Mansingh Stadium,40,27,5,9.29,8.89,1
+RCB,PBKS,Arun Jaitley Stadium,45,34,5,12.03,7.94,1
+GT,KKR,M Chinnaswamy Stadium,30,28,8,10.46,6.43,1
+LSG,RCB,Sawai Mansingh Stadium,6,34,9,5.31,1.06,1
+GT,RCB,Arun Jaitley Stadium,64,24,7,6.25,16.0,0
+MI,SRH,Arun Jaitley Stadium,43,90,6,12.4,2.87,1
+DC,RCB,Wankhede Stadium,18,79,6,25.15,1.37,1
+RCB,CSK,Sawai Mansingh Stadium,15,6,2,7.55,15.0,0
+DC,KKR,Narendra Modi Stadium,10,79,8,14.48,0.76,1
+RR,SRH,MA Chidambaram Stadium,20,42,9,11.0,2.86,1
+SRH,DC,Arun Jaitley Stadium,18,36,9,7.12,3.0,1
+MI,GT,MA Chidambaram Stadium,12,52,2,11.34,1.38,1
+RCB,PBKS,Wankhede Stadium,32,66,4,7.98,2.91,1
+CSK,PBKS,MA Chidambaram Stadium,30,39,5,6.42,4.62,1
+RR,PBKS,Narendra Modi Stadium,76,47,6,5.04,9.7,0
+CSK,GT,Narendra Modi Stadium,62,62,8,4.79,6.0,0
+KKR,LSG,Eden Gardens,58,13,9,8.43,26.77,0
+KKR,RCB,MA Chidambaram Stadium,16,33,6,8.82,2.91,1
+CSK,DC,Wankhede Stadium,60,17,4,3.1,21.18,0
+RCB,PBKS,Arun Jaitley Stadium,38,60,7,4.5,3.8,1
+RCB,LSG,Wankhede Stadium,23,35,8,5.67,3.94,1
+RCB,RR,MA Chidambaram Stadium,57,6,4,3.65,57.0,0
+CSK,RCB,Wankhede Stadium,53,35,7,11.06,9.09,1
+KKR,CSK,Narendra Modi Stadium,61,70,5,9.88,5.23,1
+LSG,MI,MA Chidambaram Stadium,49,34,6,2.87,8.65,0
+MI,CSK,Eden Gardens,67,19,5,6.47,21.16,0
+DC,RR,Sawai Mansingh Stadium,42,17,3,7.89,14.82,0
+RR,MI,M Chinnaswamy Stadium,68,82,4,26.98,4.98,1
+DC,GT,Eden Gardens,10,6,8,2.37,10.0,0
+CSK,SRH,Sawai Mansingh Stadium,36,20,8,2.65,10.8,0
+DC,KKR,Arun Jaitley Stadium,59,63,3,5.74,5.62,0
+GT,PBKS,Narendra Modi Stadium,20,48,8,6.55,2.5,1
+SRH,DC,M Chinnaswamy Stadium,65,58,4,6.02,6.72,0
+MI,SRH,Narendra Modi Stadium,66,79,2,19.55,5.01,1
+RCB,GT,Arun Jaitley Stadium,17,6,4,7.38,17.0,0
+RCB,PBKS,M Chinnaswamy Stadium,6,6,9,7.62,6.0,1
+KKR,DC,Eden Gardens,9,67,6,8.18,0.81,1
+RCB,MI,Narendra Modi Stadium,55,59,6,8.61,5.59,1
+MI,SRH,Sawai Mansingh Stadium,36,30,2,6.11,7.2,0
+DC,LSG,Eden Gardens,15,67,9,17.01,1.34,1
+RCB,SRH,MA Chidambaram Stadium,32,7,4,6.95,27.43,0
+DC,RR,Wankhede Stadium,60,88,4,33.65,4.09,1
+KKR,SRH,Arun Jaitley Stadium,62,33,6,7.64,11.27,0
+LSG,PBKS,Arun Jaitley Stadium,16,32,4,7.26,3.0,1
+RR,CSK,Narendra Modi Stadium,67,60,2,11.11,6.7,1
+KKR,RCB,Wankhede Stadium,17,42,3,11.0,2.43,1
+PBKS,CSK,Sawai Mansingh Stadium,74,71,4,17.16,6.25,1
+RCB,SRH,M Chinnaswamy Stadium,18,85,4,12.76,1.27,1
+CSK,SRH,Wankhede Stadium,50,8,6,3.12,37.5,0
+KKR,RCB,Narendra Modi Stadium,69,9,7,6.11,46.0,0
+MI,KKR,Arun Jaitley Stadium,56,6,3,9.07,56.0,0
+RCB,LSG,MA Chidambaram Stadium,15,69,2,19.53,1.3,1
+RR,LSG,Narendra Modi Stadium,48,7,8,7.43,41.14,0
+MI,KKR,Arun Jaitley Stadium,13,74,7,14.61,1.05,1
+DC,RR,Sawai Mansingh Stadium,27,72,7,6.71,2.25,1
+RCB,MI,Sawai Mansingh Stadium,52,87,4,30.19,3.59,1
+MI,DC,Arun Jaitley Stadium,10,61,8,12.68,0.98,1
+RCB,GT,Arun Jaitley Stadium,35,41,5,7.79,5.12,1
+RCB,PBKS,MA Chidambaram Stadium,13,32,8,7.53,2.44,1
+LSG,MI,Eden Gardens,16,19,2,9.34,5.05,1
+DC,MI,Arun Jaitley Stadium,72,16,4,9.01,27.0,0
+SRH,RCB,Sawai Mansingh Stadium,76,25,6,6.2,18.24,0
+MI,KKR,M Chinnaswamy Stadium,37,63,9,18.51,3.52,1
+PBKS,RCB,MA Chidambaram Stadium,22,63,9,16.49,2.1,1
+RCB,CSK,Sawai Mansingh Stadium,64,11,4,7.24,34.91,0
+PBKS,RR,Arun Jaitley Stadium,12,30,4,6.33,2.4,1
+SRH,MI,M Chinnaswamy Stadium,37,42,7,8.31,5.29,1
+LSG,RCB,Eden Gardens,23,6,5,3.14,23.0,0
+LSG,DC,Narendra Modi Stadium,13,31,8,9.59,2.52,1
+LSG,MI,Eden Gardens,61,35,5,6.52,10.46,0
+LSG,MI,M Chinnaswamy Stadium,14,69,4,14.82,1.22,1
+GT,RCB,Wankhede Stadium,80,42,7,4.23,11.43,0
+RR,PBKS,Eden Gardens,48,57,3,9.62,5.05,1
+RCB,CSK,MA Chidambaram Stadium,23,75,9,13.24,1.84,1
+LSG,KKR,MA Chidambaram Stadium,65,81,6,8.15,4.81,1
+CSK,LSG,MA Chidambaram Stadium,41,10,6,5.3,24.6,0
+RCB,SRH,Wankhede Stadium,55,80,4,11.67,4.12,1
+GT,KKR,Sawai Mansingh Stadium,58,22,4,4.01,15.82,0
+PBKS,DC,M Chinnaswamy Stadium,9,67,7,20.11,0.81,1
+RR,CSK,Sawai Mansingh Stadium,66,74,5,5.79,5.35,0
+GT,RR,Sawai Mansingh Stadium,40,87,6,23.45,2.76,1
+PBKS,KKR,Sawai Mansingh Stadium,52,18,9,4.62,17.33,0
+KKR,RCB,Eden Gardens,43,19,2,3.17,13.58,0
+LSG,DC,Wankhede Stadium,79,76,5,12.33,6.24,1
+LSG,KKR,MA Chidambaram Stadium,14,49,2,12.56,1.71,1
+LSG,MI,Arun Jaitley Stadium,17,18,5,4.85,5.67,1
+RCB,LSG,Narendra Modi Stadium,12,21,8,7.07,3.43,1
+DC,PBKS,Wankhede Stadium,9,44,8,8.25,1.23,1
+KKR,CSK,M Chinnaswamy Stadium,21,13,8,3.09,9.69,0
+RCB,SRH,Sawai Mansingh Stadium,63,76,5,19.86,4.97,1
+RR,GT,Narendra Modi Stadium,22,64,5,4.78,2.06,1
+SRH,MI,Eden Gardens,23,9,7,6.79,15.33,0
+LSG,RCB,MA Chidambaram Stadium,47,60,8,11.4,4.7,1
+MI,RR,MA Chidambaram Stadium,53,21,8,4.94,15.14,0
+LSG,GT,Sawai Mansingh Stadium,5,58,3,10.2,0.52,1
+PBKS,RR,Eden Gardens,42,60,3,6.8,4.2,1
+RCB,DC,Narendra Modi Stadium,72,16,6,9.71,27.0,0
+KKR,SRH,Arun Jaitley Stadium,44,73,4,18.05,3.62,1
+GT,LSG,Sawai Mansingh Stadium,34,82,7,19.68,2.49,1
+KKR,PBKS,M Chinnaswamy Stadium,77,78,8,16.43,5.92,1
+GT,SRH,Eden Gardens,29,18,7,3.18,9.67,0
+LSG,PBKS,Arun Jaitley Stadium,65,67,8,11.7,5.82,1
+SRH,KKR,Narendra Modi Stadium,79,52,5,13.39,9.12,1
+MI,PBKS,Sawai Mansingh Stadium,54,43,7,6.06,7.53,0
+PBKS,LSG,Narendra Modi Stadium,27,64,6,18.8,2.53,1
+MI,CSK,Wankhede Stadium,72,78,9,21.3,5.54,1
+KKR,RR,Narendra Modi Stadium,34,87,5,13.64,2.34,1
+GT,KKR,Arun Jaitley Stadium,61,43,7,13.31,8.51,1
+MI,PBKS,Wankhede Stadium,71,10,7,5.88,42.6,0
+RR,LSG,Narendra Modi Stadium,54,14,5,7.33,23.14,0
+RCB,LSG,Narendra Modi Stadium,40,51,4,8.43,4.71,1
+SRH,PBKS,Eden Gardens,65,30,3,8.59,13.0,0
+SRH,MI,M Chinnaswamy Stadium,76,31,3,9.25,14.71,0
+GT,RCB,MA Chidambaram Stadium,42,22,8,11.04,11.45,1
+RCB,CSK,M Chinnaswamy Stadium,10,19,9,4.67,3.16,1
+LSG,GT,Sawai Mansingh Stadium,43,15,7,7.07,17.2,0
+SRH,PBKS,Narendra Modi Stadium,20,30,8,3.89,4.0,1
+MI,RR,M Chinnaswamy Stadium,60,73,7,20.0,4.93,1
+RR,PBKS,Eden Gardens,21,87,4,27.04,1.45,1
+RR,RCB,Narendra Modi Stadium,47,73,3,21.56,3.86,1
+PBKS,RCB,Sawai Mansingh Stadium,32,67,2,9.77,2.87,1
+MI,LSG,Wankhede Stadium,76,46,9,10.33,9.91,0
+SRH,LSG,Arun Jaitley Stadium,41,10,9,9.84,24.6,0
+RCB,CSK,Arun Jaitley Stadium,34,52,3,9.64,3.92,1
+DC,RCB,Eden Gardens,51,30,3,11.8,10.2,1
+SRH,LSG,Wankhede Stadium,22,12,6,6.54,11.0,0
+PBKS,CSK,Eden Gardens,56,34,2,9.51,9.88,0
+CSK,DC,M Chinnaswamy Stadium,61,51,5,10.26,7.18,1
+RCB,PBKS,Wankhede Stadium,12,7,7,2.41,10.29,0
+MI,LSG,Eden Gardens,40,53,3,3.69,4.53,0
+SRH,MI,Wankhede Stadium,64,18,7,7.75,21.33,0
+CSK,KKR,Narendra Modi Stadium,47,73,9,9.62,3.86,1
+SRH,DC,MA Chidambaram Stadium,24,55,4,16.07,2.62,1
+DC,RR,Wankhede Stadium,76,58,6,15.29,7.86,1
+GT,SRH,Narendra Modi Stadium,24,16,8,4.3,9.0,0
+RR,PBKS,MA Chidambaram Stadium,50,45,7,13.36,6.67,1
+SRH,GT,M Chinnaswamy Stadium,39,46,4,9.67,5.09,0
+KKR,RCB,Arun Jaitley Stadium,30,33,2,4.44,5.45,0
+RR,RCB,MA Chidambaram Stadium,42,58,8,10.78,4.34,1
+MI,KKR,Arun Jaitley Stadium,38,6,6,5.74,38.0,0
+PBKS,KKR,MA Chidambaram Stadium,13,34,4,12.17,2.29,1
+MI,DC,MA Chidambaram Stadium,64,35,3,8.16,10.97,1
+MI,SRH,Narendra Modi Stadium,56,46,4,6.31,7.3,0
+DC,PBKS,Eden Gardens,78,74,8,20.39,6.32,1
+RR,RCB,Arun Jaitley Stadium,47,70,3,9.63,4.03,1
+PBKS,DC,Wankhede Stadium,75,66,5,18.09,6.82,1
+CSK,PBKS,M Chinnaswamy Stadium,51,64,3,9.57,4.78,1
+SRH,RR,Arun Jaitley Stadium,68,85,8,13.1,4.8,1
+RR,RCB,M Chinnaswamy Stadium,47,16,6,6.98,17.62,0
+MI,DC,Wankhede Stadium,30,6,6,3.16,30.0,0
+LSG,DC,Wankhede Stadium,30,33,5,8.82,5.45,1
+MI,RR,MA Chidambaram Stadium,6,81,4,24.92,0.44,1
+GT,RCB,Narendra Modi Stadium,54,45,3,11.84,7.2,1
+MI,RR,Narendra Modi Stadium,80,61,9,8.16,7.87,1
+GT,SRH,Narendra Modi Stadium,64,20,9,2.71,19.2,0
+KKR,DC,Arun Jaitley Stadium,23,8,2,7.63,17.25,0
+LSG,KKR,Sawai Mansingh Stadium,18,87,8,17.59,1.24,1
+RCB,GT,Arun Jaitley Stadium,46,6,4,7.15,46.0,0
+GT,MI,Eden Gardens,19,57,9,6.0,2.0,1
+GT,KKR,Narendra Modi Stadium,37,21,3,8.66,10.57,0
+CSK,RR,Eden Gardens,48,72,6,7.38,4.0,1
+LSG,KKR,Eden Gardens,17,14,9,4.6,7.29,0
+RR,DC,Wankhede Stadium,10,15,3,2.97,4.0,1
+RCB,LSG,Narendra Modi Stadium,46,82,6,10.63,3.37,1
+SRH,KKR,MA Chidambaram Stadium,6,75,8,9.6,0.48,1
+DC,KKR,Arun Jaitley Stadium,54,9,8,8.48,36.0,0
+KKR,DC,Sawai Mansingh Stadium,67,75,4,21.2,5.36,1
+CSK,GT,Arun Jaitley Stadium,17,74,6,15.39,1.38,1
+SRH,PBKS,Narendra Modi Stadium,68,87,9,25.0,4.69,1
+RCB,KKR,Sawai Mansingh Stadium,63,21,4,8.97,18.0,0
+MI,CSK,Narendra Modi Stadium,41,76,9,10.14,3.24,1
+LSG,KKR,Narendra Modi Stadium,79,7,2,7.87,67.71,0
+CSK,MI,Wankhede Stadium,31,6,4,5.26,31.0,0
+SRH,PBKS,Wankhede Stadium,79,41,3,11.76,11.56,1
+RCB,LSG,Narendra Modi Stadium,29,69,7,9.52,2.52,1
+GT,LSG,Arun Jaitley Stadium,19,12,3,6.37,9.5,0
+CSK,SRH,MA Chidambaram Stadium,6,49,4,5.68,0.73,1
+RCB,KKR,Narendra Modi Stadium,27,74,7,16.18,2.19,1
+GT,KKR,Narendra Modi Stadium,17,12,6,5.22,8.5,0
+LSG,SRH,Narendra Modi Stadium,31,14,4,6.65,13.29,0
+DC,RR,Narendra Modi Stadium,40,52,8,8.67,4.62,1
+CSK,GT,Sawai Mansingh Stadium,19,16,2,10.12,7.12,1
+GT,SRH,Narendra Modi Stadium,12,72,4,16.12,1.0,1
+SRH,GT,Arun Jaitley Stadium,41,24,4,8.68,10.25,0
+GT,RCB,Narendra Modi Stadium,71,84,6,22.37,5.07,1
+PBKS,RCB,Narendra Modi Stadium,48,80,2,17.58,3.6,1
+GT,CSK,M Chinnaswamy Stadium,70,12,5,8.56,35.0,0
+RCB,RR,Narendra Modi Stadium,62,80,5,11.82,4.65,1
+GT,RR,Eden Gardens,14,30,3,11.21,2.8,1
+GT,DC,MA Chidambaram Stadium,22,6,3,9.06,22.0,0
+MI,PBKS,Narendra Modi Stadium,59,18,5,8.64,19.67,0
+GT,RCB,Wankhede Stadium,23,15,8,8.39,9.2,1
+PBKS,KKR,MA Chidambaram Stadium,59,79,7,13.82,4.48,1
+MI,LSG,Sawai Mansingh Stadium,16,10,2,7.69,9.6,1
+LSG,SRH,Eden Gardens,46,60,3,14.6,4.6,1
+DC,KKR,Wankhede Stadium,35,24,8,10.19,8.75,1
+RR,SRH,Wankhede Stadium,38,63,5,10.64,3.62,1
+DC,KKR,Wankhede Stadium,42,66,6,12.36,3.82,1
+PBKS,GT,MA Chidambaram Stadium,56,34,7,3.57,9.88,0
+GT,CSK,Arun Jaitley Stadium,47,15,8,3.54,18.8,0
+MI,PBKS,Eden Gardens,44,82,8,26.45,3.22,1
+RR,SRH,Eden Gardens,17,15,9,7.49,6.8,1
+MI,DC,Arun Jaitley Stadium,34,39,8,8.81,5.23,1
+CSK,RCB,Eden Gardens,55,67,6,15.11,4.93,1
+CSK,MI,Wankhede Stadium,24,84,3,6.95,1.71,1
+GT,CSK,Wankhede Stadium,49,49,5,14.36,6.0,1
+LSG,DC,Arun Jaitley Stadium,9,86,5,27.68,0.63,1
+PBKS,SRH,Narendra Modi Stadium,40,69,2,8.57,3.48,1
+RR,RCB,Wankhede Stadium,43,6,2,4.47,43.0,0
+DC,GT,Eden Gardens,40,26,2,2.88,9.23,0
+SRH,DC,Wankhede Stadium,32,74,9,7.24,2.59,1
+SRH,CSK,M Chinnaswamy Stadium,56,71,7,8.02,4.73,1
+PBKS,GT,M Chinnaswamy Stadium,22,64,2,18.48,2.06,1
+DC,RCB,Narendra Modi Stadium,73,39,8,5.07,11.23,0
+CSK,DC,M Chinnaswamy Stadium,21,52,4,11.06,2.42,1
+DC,KKR,Narendra Modi Stadium,32,68,7,7.67,2.82,1
+RCB,CSK,Narendra Modi Stadium,60,66,2,13.89,5.45,1
+RCB,GT,Eden Gardens,44,71,7,20.74,3.72,1
+DC,GT,Wankhede Stadium,16,79,5,10.74,1.22,1
+RR,GT,M Chinnaswamy Stadium,72,52,4,15.63,8.31,1
+MI,RCB,Narendra Modi Stadium,19,28,9,6.25,4.07,1
+LSG,DC,Arun Jaitley Stadium,19,55,3,11.11,2.07,1
+PBKS,RCB,Arun Jaitley Stadium,56,43,5,5.47,7.81,0
+LSG,RCB,Narendra Modi Stadium,74,57,5,7.9,7.79,0
+PBKS,RR,Narendra Modi Stadium,76,55,5,5.28,8.29,0
+SRH,PBKS,Arun Jaitley Stadium,77,60,9,5.3,7.7,1
+MI,LSG,Arun Jaitley Stadium,64,71,2,8.15,5.41,1
+CSK,GT,Arun Jaitley Stadium,36,23,9,7.14,9.39,0
+DC,RCB,Narendra Modi Stadium,46,43,8,5.86,6.42,1
+LSG,KKR,Narendra Modi Stadium,51,27,7,6.84,11.33,0
+MI,LSG,M Chinnaswamy Stadium,20,18,4,3.71,6.67,0
+GT,SRH,MA Chidambaram Stadium,62,83,6,13.61,4.48,1
+DC,PBKS,Wankhede Stadium,14,59,7,9.21,1.42,1
+KKR,SRH,Eden Gardens,37,38,6,6.84,5.84,1
+LSG,CSK,Narendra Modi Stadium,77,82,3,19.68,5.63,1
+RR,KKR,Eden Gardens,26,41,5,10.38,3.8,1
+KKR,MI,Wankhede Stadium,40,46,7,8.77,5.22,1
+SRH,LSG,Wankhede Stadium,53,53,3,10.54,6.0,1
+DC,PBKS,M Chinnaswamy Stadium,5,56,4,11.23,0.54,1
+RR,CSK,Narendra Modi Stadium,26,87,9,27.64,1.79,1
+PBKS,RCB,Eden Gardens,8,49,8,13.76,0.98,1
+LSG,GT,M Chinnaswamy Stadium,25,11,7,2.65,13.64,0
+PBKS,RR,Eden Gardens,42,26,4,10.06,9.69,1
+RCB,KKR,MA Chidambaram Stadium,9,61,5,9.69,0.89,1
+DC,RCB,Narendra Modi Stadium,7,58,7,6.37,0.72,1
+CSK,SRH,Eden Gardens,24,33,4,8.41,4.36,1
+PBKS,DC,Sawai Mansingh Stadium,76,45,2,11.45,10.13,1
+CSK,DC,MA Chidambaram Stadium,30,71,8,6.17,2.54,1
+LSG,RCB,Arun Jaitley Stadium,63,58,7,8.35,6.52,1
+GT,RCB,Narendra Modi Stadium,31,32,7,9.38,5.81,1
+MI,CSK,Eden Gardens,78,46,6,4.88,10.17,0
+RCB,DC,Arun Jaitley Stadium,69,27,8,5.45,15.33,0
+PBKS,RCB,MA Chidambaram Stadium,16,48,6,11.51,2.0,1
+RCB,RR,MA Chidambaram Stadium,26,63,3,5.21,2.48,1
+KKR,LSG,M Chinnaswamy Stadium,48,82,5,7.62,3.51,1
+RCB,MI,Wankhede Stadium,23,37,6,5.87,3.73,1
+RCB,SRH,Wankhede Stadium,38,44,8,7.86,5.18,1
+CSK,MI,Eden Gardens,55,49,7,3.73,6.73,0
+RCB,MI,M Chinnaswamy Stadium,73,46,7,6.15,9.52,0
+LSG,RR,M Chinnaswamy Stadium,30,51,7,15.09,3.53,1
+RR,SRH,Wankhede Stadium,70,79,4,19.1,5.32,1
+GT,DC,Eden Gardens,60,85,9,22.41,4.24,1
+SRH,PBKS,Narendra Modi Stadium,19,44,6,6.43,2.59,1
+SRH,GT,Eden Gardens,17,14,7,6.36,7.29,0
+KKR,SRH,Arun Jaitley Stadium,69,49,4,15.08,8.45,1
+GT,CSK,Narendra Modi Stadium,40,31,5,3.27,7.74,0
+CSK,RCB,Wankhede Stadium,33,59,2,8.02,3.36,1
+SRH,LSG,Eden Gardens,60,73,4,15.71,4.93,1
+GT,KKR,Arun Jaitley Stadium,56,6,2,7.72,56.0,0
+DC,RCB,MA Chidambaram Stadium,77,10,5,2.91,46.2,0
+RCB,RR,Wankhede Stadium,8,28,6,9.47,1.71,1
+GT,RCB,Sawai Mansingh Stadium,48,31,9,9.93,9.29,1
+MI,DC,M Chinnaswamy Stadium,20,88,5,20.38,1.36,1
+KKR,MI,MA Chidambaram Stadium,10,83,9,11.48,0.72,1
+KKR,RR,M Chinnaswamy Stadium,62,73,8,19.1,5.1,1
+RCB,CSK,Arun Jaitley Stadium,5,21,6,8.66,1.43,1
+RCB,KKR,MA Chidambaram Stadium,52,64,5,16.77,4.88,1
+RR,GT,Eden Gardens,10,46,5,14.39,1.3,1
+LSG,KKR,Eden Gardens,74,58,7,13.59,7.66,1
+SRH,CSK,Sawai Mansingh Stadium,15,59,8,8.71,1.53,1
+LSG,RCB,Arun Jaitley Stadium,52,12,5,8.21,26.0,0
+CSK,DC,Sawai Mansingh Stadium,76,85,3,20.34,5.36,1
+CSK,MI,Eden Gardens,73,60,3,11.41,7.3,1
+SRH,LSG,Narendra Modi Stadium,75,56,7,14.25,8.04,1
+DC,RR,M Chinnaswamy Stadium,63,55,2,14.21,6.87,1
+SRH,CSK,Sawai Mansingh Stadium,53,81,4,16.88,3.93,1
+RCB,KKR,Narendra Modi Stadium,74,21,9,7.26,21.14,0
+RR,LSG,Arun Jaitley Stadium,43,87,7,13.89,2.97,1
+LSG,CSK,Sawai Mansingh Stadium,24,58,3,8.24,2.48,1
+KKR,PBKS,Narendra Modi Stadium,50,6,7,7.92,50.0,0
+SRH,KKR,Eden Gardens,10,49,9,7.95,1.22,1
+RCB,SRH,Arun Jaitley Stadium,29,18,2,7.75,9.67,0
+MI,RR,M Chinnaswamy Stadium,35,56,8,11.89,3.75,1
+KKR,GT,Arun Jaitley Stadium,22,61,7,8.66,2.16,1
+MI,CSK,Narendra Modi Stadium,70,24,4,6.62,17.5,0
+RCB,RR,M Chinnaswamy Stadium,28,34,6,8.18,4.94,1
+DC,CSK,MA Chidambaram Stadium,77,82,9,13.23,5.63,1
+SRH,GT,Arun Jaitley Stadium,49,53,8,11.44,5.55,1
+GT,PBKS,M Chinnaswamy Stadium,68,36,9,6.79,11.33,0
+SRH,RCB,Narendra Modi Stadium,17,40,8,7.95,2.55,1
+GT,CSK,Wankhede Stadium,12,70,5,20.84,1.03,1
+KKR,PBKS,Narendra Modi Stadium,24,67,7,17.84,2.15,1
+SRH,CSK,Sawai Mansingh Stadium,50,73,5,20.52,4.11,1
+MI,RR,M Chinnaswamy Stadium,45,72,2,9.75,3.75,1
+DC,SRH,Wankhede Stadium,77,82,5,6.67,5.63,1
+RCB,PBKS,M Chinnaswamy Stadium,39,79,9,21.19,2.96,1
+SRH,LSG,Eden Gardens,77,75,6,15.68,6.16,1
+DC,RCB,Eden Gardens,55,53,3,6.04,6.23,1
+CSK,PBKS,MA Chidambaram Stadium,71,82,6,24.68,5.2,1
+GT,KKR,Arun Jaitley Stadium,67,60,5,17.4,6.7,1
+GT,RCB,Sawai Mansingh Stadium,11,25,8,7.85,2.64,1
+RCB,SRH,Narendra Modi Stadium,80,72,8,10.25,6.67,1
+MI,RR,Sawai Mansingh Stadium,71,51,4,15.0,8.35,1
+DC,LSG,Sawai Mansingh Stadium,25,82,5,17.62,1.83,1
+PBKS,RCB,Arun Jaitley Stadium,72,85,2,11.38,5.08,1
+GT,SRH,Arun Jaitley Stadium,72,13,5,2.82,33.23,0
+RR,MI,Sawai Mansingh Stadium,10,63,3,16.32,0.95,1
+SRH,RCB,Sawai Mansingh Stadium,62,60,9,7.3,6.2,1
+MI,SRH,Arun Jaitley Stadium,62,7,3,9.57,53.14,0
+CSK,RR,MA Chidambaram Stadium,18,21,6,10.24,5.14,1
+LSG,SRH,Sawai Mansingh Stadium,46,56,8,8.87,4.93,1
+CSK,SRH,MA Chidambaram Stadium,77,52,6,6.88,8.88,1
+PBKS,LSG,MA Chidambaram Stadium,47,15,7,9.71,18.8,0
+GT,CSK,MA Chidambaram Stadium,74,6,4,4.95,74.0,0
+LSG,PBKS,Narendra Modi Stadium,70,66,8,12.13,6.36,1
+LSG,RCB,MA Chidambaram Stadium,60,27,6,3.57,13.33,0
+SRH,LSG,Eden Gardens,20,11,5,4.7,10.91,0
+CSK,RR,M Chinnaswamy Stadium,12,73,2,19.62,0.99,1
+RR,PBKS,Eden Gardens,62,47,9,10.91,7.91,1
+RR,RCB,Arun Jaitley Stadium,12,81,7,6.31,0.89,1
+KKR,RCB,Eden Gardens,42,69,7,14.71,3.65,1
+RR,LSG,Arun Jaitley Stadium,49,35,3,4.61,8.4,0
+MI,SRH,MA Chidambaram Stadium,79,22,4,8.59,21.55,0
+KKR,DC,Eden Gardens,58,89,6,14.71,3.91,1
+RR,KKR,MA Chidambaram Stadium,59,70,6,17.07,5.06,1
+LSG,GT,M Chinnaswamy Stadium,21,6,7,7.03,21.0,0
+RCB,GT,MA Chidambaram Stadium,49,87,5,18.7,3.38,1
+SRH,CSK,Narendra Modi Stadium,68,51,5,9.57,8.0,1
+LSG,PBKS,Wankhede Stadium,46,13,3,8.7,21.23,0
+RR,DC,Sawai Mansingh Stadium,48,64,2,18.8,4.5,1
+LSG,SRH,M Chinnaswamy Stadium,10,79,6,14.33,0.76,1
+PBKS,MI,Arun Jaitley Stadium,26,11,4,5.8,14.18,0
+SRH,GT,MA Chidambaram Stadium,59,56,3,9.91,6.32,1
+SRH,KKR,Wankhede Stadium,35,73,2,18.46,2.88,1
+RCB,PBKS,Narendra Modi Stadium,65,76,2,17.67,5.13,1
+SRH,GT,Narendra Modi Stadium,42,40,6,6.52,6.3,0
+GT,CSK,Wankhede Stadium,60,27,7,3.48,13.33,0
+RR,PBKS,Arun Jaitley Stadium,9,18,9,10.35,3.0,1
+DC,MI,M Chinnaswamy Stadium,33,59,9,12.87,3.36,1
+GT,DC,Arun Jaitley Stadium,74,26,5,4.23,17.08,0
+PBKS,DC,Sawai Mansingh Stadium,46,37,8,11.96,7.46,1
+SRH,PBKS,Arun Jaitley Stadium,62,48,6,11.75,7.75,1
+LSG,KKR,Arun Jaitley Stadium,34,25,3,2.68,8.16,0
+GT,MI,Eden Gardens,73,22,8,11.05,19.91,0
+PBKS,CSK,M Chinnaswamy Stadium,36,73,3,12.86,2.96,1
+RCB,KKR,MA Chidambaram Stadium,67,21,7,3.09,19.14,0
+SRH,CSK,Wankhede Stadium,78,42,9,5.54,11.14,0
+PBKS,GT,Arun Jaitley Stadium,9,44,7,10.79,1.23,1
+GT,LSG,M Chinnaswamy Stadium,47,73,9,11.15,3.86,1
+DC,GT,MA Chidambaram Stadium,42,8,6,2.47,31.5,0
+KKR,PBKS,Sawai Mansingh Stadium,37,71,3,16.91,3.13,1
+KKR,CSK,Wankhede Stadium,67,87,5,10.91,4.62,1
+LSG,GT,MA Chidambaram Stadium,73,68,9,7.09,6.44,1
+RR,DC,MA Chidambaram Stadium,69,78,5,19.28,5.31,1
+MI,RR,M Chinnaswamy Stadium,31,25,8,5.44,7.44,0
+RR,SRH,Sawai Mansingh Stadium,28,31,4,4.66,5.42,0
+PBKS,KKR,Arun Jaitley Stadium,71,57,5,10.95,7.47,1
+RCB,MI,M Chinnaswamy Stadium,46,18,8,9.05,15.33,0
+SRH,CSK,Wankhede Stadium,62,54,5,4.82,6.89,0
+GT,CSK,Arun Jaitley Stadium,11,43,2,7.8,1.53,1
+PBKS,GT,Arun Jaitley Stadium,5,90,5,30.4,0.33,1
+RR,SRH,M Chinnaswamy Stadium,57,76,3,13.15,4.5,1
+GT,RCB,Wankhede Stadium,70,70,7,13.01,6.0,1
+PBKS,RCB,Arun Jaitley Stadium,19,29,2,3.71,3.93,1
+MI,RR,Sawai Mansingh Stadium,77,36,6,8.49,12.83,0
+CSK,SRH,Eden Gardens,60,57,6,15.29,6.32,1
+LSG,GT,MA Chidambaram Stadium,40,19,3,8.57,12.63,0
+GT,SRH,Sawai Mansingh Stadium,71,8,3,4.03,53.25,0
+KKR,RCB,Narendra Modi Stadium,59,69,5,11.07,5.13,1
+CSK,GT,Sawai Mansingh Stadium,21,8,2,3.01,15.75,0
+RR,GT,M Chinnaswamy Stadium,72,35,9,8.79,12.34,0
+GT,CSK,M Chinnaswamy Stadium,51,39,3,10.52,7.85,1
+RR,SRH,MA Chidambaram Stadium,72,58,7,5.44,7.45,0
+RCB,KKR,M Chinnaswamy Stadium,60,11,9,5.25,32.73,0
+DC,RR,MA Chidambaram Stadium,34,89,6,21.96,2.29,1
+RR,CSK,Arun Jaitley Stadium,25,72,5,19.87,2.08,1
+RR,CSK,Narendra Modi Stadium,41,70,9,16.27,3.51,1
+PBKS,CSK,Eden Gardens,45,58,9,13.3,4.66,1
+PBKS,LSG,Sawai Mansingh Stadium,10,87,3,22.96,0.69,1
+PBKS,KKR,Eden Gardens,35,46,7,13.66,4.57,1
+CSK,PBKS,MA Chidambaram Stadium,32,48,7,5.88,4.0,0
+KKR,PBKS,MA Chidambaram Stadium,42,52,3,13.45,4.85,1
+CSK,DC,Arun Jaitley Stadium,33,7,3,8.07,28.29,0
+SRH,KKR,Wankhede Stadium,57,63,8,9.26,5.43,1
+GT,KKR,MA Chidambaram Stadium,61,22,6,10.25,16.64,0
+GT,RCB,M Chinnaswamy Stadium,18,7,7,5.61,15.43,0
+DC,KKR,Narendra Modi Stadium,59,49,9,8.55,7.22,1
+DC,KKR,Sawai Mansingh Stadium,58,18,3,3.08,19.33,0
+PBKS,DC,Wankhede Stadium,28,30,7,9.07,5.6,1
+MI,GT,Wankhede Stadium,23,56,8,4.81,2.46,1
+LSG,RCB,MA Chidambaram Stadium,65,43,7,4.38,9.07,0
+RR,PBKS,Wankhede Stadium,10,16,3,9.31,3.75,1
+CSK,MI,MA Chidambaram Stadium,14,66,3,14.0,1.27,1
+SRH,GT,Narendra Modi Stadium,43,85,4,20.34,3.04,1
+RR,RCB,Eden Gardens,75,39,3,6.12,11.54,0
+GT,RCB,MA Chidambaram Stadium,56,47,9,12.56,7.15,1
+DC,RCB,Narendra Modi Stadium,63,27,6,5.55,14.0,0
+CSK,RCB,Arun Jaitley Stadium,34,31,4,7.35,6.58,1
+RCB,SRH,M Chinnaswamy Stadium,5,81,7,6.62,0.37,1
+RCB,SRH,Wankhede Stadium,67,63,9,10.53,6.38,1
+CSK,PBKS,MA Chidambaram Stadium,55,73,2,5.9,4.52,1
+LSG,GT,Arun Jaitley Stadium,14,6,3,4.13,14.0,0
+KKR,RCB,Narendra Modi Stadium,79,15,9,6.23,31.6,0
+MI,KKR,Narendra Modi Stadium,48,57,5,4.86,5.05,1
+KKR,PBKS,Arun Jaitley Stadium,69,14,4,9.38,29.57,0
+RR,RCB,Narendra Modi Stadium,80,31,3,11.08,15.48,0
+SRH,CSK,Arun Jaitley Stadium,7,78,3,9.71,0.54,1
+MI,RCB,Sawai Mansingh Stadium,19,79,4,6.47,1.44,1
+KKR,MI,MA Chidambaram Stadium,44,38,9,5.88,6.95,0
+RCB,RR,Sawai Mansingh Stadium,74,63,3,12.77,7.05,1
+CSK,GT,M Chinnaswamy Stadium,34,86,2,12.68,2.37,1
+LSG,KKR,Arun Jaitley Stadium,26,78,7,11.29,2.0,1
+PBKS,LSG,Wankhede Stadium,34,66,2,13.78,3.09,1
+LSG,KKR,MA Chidambaram Stadium,18,54,4,15.5,2.0,1
+MI,CSK,Arun Jaitley Stadium,69,66,6,17.67,6.27,1
+LSG,RCB,Sawai Mansingh Stadium,37,70,6,16.14,3.17,1
+MI,PBKS,Arun Jaitley Stadium,79,54,3,16.33,8.78,1
+DC,SRH,Wankhede Stadium,80,13,2,8.87,36.92,0
+DC,PBKS,Narendra Modi Stadium,21,49,8,5.21,2.57,1
+KKR,RR,Sawai Mansingh Stadium,44,55,2,6.45,4.8,1
+KKR,CSK,Sawai Mansingh Stadium,39,25,2,4.9,9.36,0
+LSG,KKR,Sawai Mansingh Stadium,37,73,4,18.7,3.04,1
+GT,RR,Arun Jaitley Stadium,19,32,8,5.21,3.56,1
+RR,RCB,M Chinnaswamy Stadium,34,72,4,21.39,2.83,1
+SRH,MI,Eden Gardens,19,9,7,5.71,12.67,0
+DC,LSG,Narendra Modi Stadium,54,25,5,4.18,12.96,0
+MI,LSG,MA Chidambaram Stadium,11,28,6,9.28,2.36,1
+RR,SRH,Arun Jaitley Stadium,42,78,6,12.17,3.23,1
+PBKS,KKR,Eden Gardens,69,59,8,4.85,7.02,0
+PBKS,RCB,MA Chidambaram Stadium,44,43,8,5.16,6.14,0
+MI,CSK,Sawai Mansingh Stadium,60,61,5,7.73,5.9,1
+SRH,RCB,Arun Jaitley Stadium,54,43,6,5.39,7.53,0
+LSG,PBKS,Sawai Mansingh Stadium,56,78,5,23.91,4.31,1
+RCB,CSK,Narendra Modi Stadium,76,23,2,9.44,19.83,0
+MI,LSG,Narendra Modi Stadium,28,36,4,11.37,4.67,1
+CSK,MI,Wankhede Stadium,10,16,9,5.29,3.75,1
+RR,SRH,MA Chidambaram Stadium,79,66,7,17.89,7.18,1
+RR,PBKS,M Chinnaswamy Stadium,55,7,7,8.83,47.14,0
+MI,RR,Arun Jaitley Stadium,20,84,7,8.83,1.43,1
+SRH,RR,Arun Jaitley Stadium,68,51,6,4.09,8.0,0
+DC,CSK,Narendra Modi Stadium,67,64,7,13.76,6.28,1
+CSK,SRH,Sawai Mansingh Stadium,46,77,2,17.18,3.58,1
+LSG,DC,M Chinnaswamy Stadium,68,37,5,7.1,11.03,0
+DC,PBKS,Sawai Mansingh Stadium,30,48,3,4.37,3.75,1
+DC,RR,Narendra Modi Stadium,79,34,2,3.92,13.94,0
+GT,PBKS,Arun Jaitley Stadium,69,39,6,4.33,10.62,0
+CSK,DC,Narendra Modi Stadium,61,42,6,11.16,8.71,1
+DC,SRH,Arun Jaitley Stadium,36,82,2,10.16,2.63,1
+SRH,CSK,Sawai Mansingh Stadium,69,64,2,16.85,6.47,1
+GT,KKR,M Chinnaswamy Stadium,48,15,3,4.06,19.2,0
+CSK,LSG,Arun Jaitley Stadium,52,68,6,8.84,4.59,1
+SRH,GT,Arun Jaitley Stadium,46,58,9,4.56,4.76,0
+DC,RR,Arun Jaitley Stadium,60,12,9,10.0,30.0,0
+RR,GT,Sawai Mansingh Stadium,25,88,5,30.0,1.7,1
+GT,KKR,MA Chidambaram Stadium,44,70,7,9.88,3.77,1
+PBKS,LSG,MA Chidambaram Stadium,54,71,8,18.27,4.56,1
+RCB,LSG,Narendra Modi Stadium,51,29,3,7.48,10.55,0
+KKR,LSG,Eden Gardens,79,55,8,8.61,8.62,0
+LSG,PBKS,Arun Jaitley Stadium,57,45,9,14.32,7.6,1
+CSK,KKR,M Chinnaswamy Stadium,28,18,4,4.79,9.33,0
+KKR,SRH,Arun Jaitley Stadium,50,28,3,3.42,10.71,0
+PBKS,KKR,M Chinnaswamy Stadium,19,81,8,23.75,1.41,1
+KKR,CSK,Wankhede Stadium,6,58,6,11.94,0.62,1
+CSK,RR,Wankhede Stadium,71,45,5,11.13,9.47,1
+GT,SRH,MA Chidambaram Stadium,7,7,6,4.84,6.0,1
+SRH,LSG,Eden Gardens,38,16,4,3.82,14.25,0
+PBKS,CSK,Eden Gardens,27,86,8,26.79,1.88,1
+MI,DC,Arun Jaitley Stadium,31,81,3,15.31,2.3,1
+PBKS,LSG,Wankhede Stadium,37,90,7,33.8,2.47,1
+MI,PBKS,Narendra Modi Stadium,9,22,7,10.06,2.45,1
+GT,KKR,MA Chidambaram Stadium,6,12,6,3.0,3.0,0
+PBKS,DC,Narendra Modi Stadium,72,17,4,6.67,25.41,0
+GT,CSK,Wankhede Stadium,68,80,3,15.91,5.1,1
+PBKS,DC,Eden Gardens,74,54,9,7.98,8.22,1
+RCB,PBKS,Narendra Modi Stadium,12,66,9,15.33,1.09,1
+LSG,RR,Sawai Mansingh Stadium,11,58,4,15.29,1.14,1
+RCB,KKR,Arun Jaitley Stadium,34,30,9,9.87,6.8,1
+CSK,DC,MA Chidambaram Stadium,29,6,6,8.43,29.0,0
+DC,GT,Sawai Mansingh Stadium,8,16,4,9.02,3.0,1
+LSG,SRH,MA Chidambaram Stadium,11,87,2,25.45,0.76,1
+MI,RR,MA Chidambaram Stadium,12,72,2,8.61,1.0,1
+KKR,RR,Eden Gardens,7,40,5,3.94,1.05,1
+DC,GT,M Chinnaswamy Stadium,9,10,5,5.99,5.4,1
+RR,KKR,Wankhede Stadium,6,51,4,7.3,0.71,1
+PBKS,CSK,Arun Jaitley Stadium,80,71,2,22.22,6.76,1
+MI,KKR,MA Chidambaram Stadium,8,52,5,5.66,0.92,1
+LSG,MI,MA Chidambaram Stadium,11,62,4,18.02,1.06,1
+RR,KKR,Arun Jaitley Stadium,6,19,8,4.23,1.89,1
+GT,MI,MA Chidambaram Stadium,69,69,9,11.43,6.0,1
+MI,KKR,Wankhede Stadium,43,67,5,8.74,3.85,1
+DC,CSK,MA Chidambaram Stadium,35,82,4,22.06,2.56,1
+LSG,KKR,M Chinnaswamy Stadium,64,70,9,21.46,5.49,1
+CSK,KKR,Arun Jaitley Stadium,5,88,2,17.92,0.34,1
+RR,CSK,Wankhede Stadium,23,49,9,13.73,2.82,1
+GT,MI,M Chinnaswamy Stadium,36,79,3,13.43,2.73,1
+KKR,RCB,Sawai Mansingh Stadium,20,63,7,16.7,1.9,1
+PBKS,CSK,Sawai Mansingh Stadium,25,11,4,6.52,13.64,0
+RR,SRH,Narendra Modi Stadium,41,6,4,5.03,41.0,0
+LSG,SRH,Narendra Modi Stadium,59,61,9,10.0,5.8,1
+DC,PBKS,Sawai Mansingh Stadium,18,36,7,5.61,3.0,1
+KKR,CSK,Sawai Mansingh Stadium,16,59,2,10.2,1.63,1
+SRH,CSK,Wankhede Stadium,34,47,9,13.39,4.34,1
+CSK,KKR,M Chinnaswamy Stadium,47,20,3,3.07,14.1,0
+RCB,LSG,Wankhede Stadium,53,82,3,8.87,3.88,1
+CSK,LSG,Eden Gardens,7,41,8,11.3,1.02,1
+DC,RCB,Narendra Modi Stadium,29,69,8,8.82,2.52,1
+KKR,GT,Sawai Mansingh Stadium,68,21,7,8.96,19.43,0
+PBKS,RCB,Eden Gardens,66,70,7,9.15,5.66,1
+DC,RR,M Chinnaswamy Stadium,18,21,9,2.5,5.14,0
+LSG,GT,Sawai Mansingh Stadium,58,86,6,18.21,4.05,1
+GT,RCB,MA Chidambaram Stadium,34,52,7,7.43,3.92,1
+GT,MI,MA Chidambaram Stadium,65,76,5,8.33,5.13,1
+PBKS,KKR,Eden Gardens,6,33,7,4.38,1.09,1
+SRH,KKR,Arun Jaitley Stadium,29,89,2,24.71,1.96,1
+CSK,KKR,MA Chidambaram Stadium,16,88,3,21.32,1.09,1
+DC,GT,MA Chidambaram Stadium,10,20,6,6.33,3.0,1
+RCB,KKR,Arun Jaitley Stadium,70,9,5,4.18,46.67,0
+RR,LSG,Eden Gardens,67,46,7,5.0,8.74,0
+SRH,RCB,Narendra Modi Stadium,50,55,9,7.96,5.45,1
+RCB,PBKS,Narendra Modi Stadium,63,40,7,4.17,9.45,0

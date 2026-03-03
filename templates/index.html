@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL Win Probability</title>
+<style>
+body { font-family: Arial; background:#f2f2f2; }
+.box { width:420px; margin:auto; background:#fff; padding:20px; margin-top:40px; border-radius:10px; }
+h2 { text-align:center; color:#e65100; }
+label { font-weight:bold; }
+input, select, button { width:100%; padding:8px; margin:6px 0; }
+button { background:#ff9800; color:#fff; font-size:16px; border:none; }
+.target { background:#fff3e0; padding:10px; border-radius:8px; margin-bottom:10px; text-align:center; }
+.result { background:#e3f2fd; padding:10px; border-radius:8px; margin-top:10px; }
+.win { color:green; font-weight:bold; }
+.lose { color:red; font-weight:bold; }
+.err { color:red; text-align:center; font-weight:bold; }
+</style>
+</head>
+
+<body>
+<div class="box">
+
+<h2>IPL Win Probability Predictor</h2>
+
+{% if error %}
+<p class="err">⚠ {{error}}</p>
+{% endif %}
+
+{% if result %}
+<div class="target">
+<b>Target:</b> {{target}} |
+<b>Score:</b> {{score}}/{{wickets}} |
+<b>Overs:</b> {{overs}}
+</div>
+{% endif %}
+
+<form method="post" action="/predict">
+<label>Batting Team</label>
+<select name="batting" required>
+<option value="">Select</option>
+{% for t in teams %}<option>{{t}}</option>{% endfor %}
+</select>
+
+<label>Bowling Team</label>
+<select name="bowling" required>
+<option value="">Select</option>
+{% for t in teams %}<option>{{t}}</option>{% endfor %}
+</select>
+
+<label>Venue</label>
+<select name="venue" required>
+<option value="">Select</option>
+{% for v in venues %}<option>{{v}}</option>{% endfor %}
+</select>
+
+<label>Current Score</label>
+<input name="score" required>
+
+<label>Wickets Out</label>
+<input name="wickets" required>
+
+<label>Overs Completed</label>
+<input name="overs" required placeholder="e.g. 14.3 or 20.00">
+
+<label>Target</label>
+<input name="target" required>
+
+<button type="submit">Find Win Probability</button>
+</form>
+
+{% if result %}
+<div class="result">
+<h3 class="win">🏏 Batting Team ({{batting}})</h3>
+<p>Winning Probability: {{batting_win}} %</p>
+<hr>
+<h3 class="lose">🎯 Bowling Team ({{bowling}})</h3>
+<p>Winning Probability: {{bowling_win}} %</p>
+</div>
+{% endif %}
+
+</div>
+</body>
+</html>
